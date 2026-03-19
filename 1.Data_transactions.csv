@@ -1,0 +1,511 @@
+transaction_id,date,description,amount,type,category
+TXN1000,23-11-2024,Amazon Purchase,5958.25,debit,Shopping
+TXN1001,06-10-2024,,3433.18,debit,Shopping
+TXN1002,11-04-2024,Monthly Salary,56613.22,credit,
+TXN1003,23-12-2024,Book Purchase,2295.18,debit,Education
+TXN1004,02-07-2024,Health Insurance,2189.71,debit,Healthcare
+TXN1005,10-02-2024,Monthly Salary,74882.14,credit,Salary
+TXN1006,24-01-2024,Internet Recharge,7883.25,debit,Utilities
+TXN1007,05-07-2024,Metro Card Recharge,2906.64,debit,Transport
+TXN1008,21-11-2024,Rapido,5860.1,debit,Transport
+TXN1009,12-10-2024,Internet Recharge,6758.53,debit,Utilities
+TXN1010,17-05-2024,Flipkart Order,7313.78,debit,Shopping
+TXN1011,25-11-2024,Monthly Rent,11178.56,debit,Rent
+TXN1012,25-10-2024,Book Purchase,1832.63,debit,Education
+TXN1013,26-02-2024,Uber Ride,6357.43,debit,Transport
+TXN1014,27-09-2024,,6900.16,debit,Entertainment
+TXN1015,16-05-2024,Pharmacy,,debit,Healthcare
+TXN1016,13-09-2024,Rapido,7309.76,debit,Transport
+TXN1017,19-03-2024,Doctor Consultation,4361.09,debit,
+TXN1018,10-01-2024,Myntra,7041.9,debit,Shopping
+TXN1019,10-02-2024,DMart,6546.58,debit,Shopping
+TXN1020,08-10-2024,Metro Card Recharge,4268.62,debit,Transport
+TXN1021,19-12-2024,Internet Recharge,3252.04,debit,Utilities
+TXN1022,06-05-2024,Electricity Bill,2770.88,debit,Utilities
+TXN1023,19-11-2024,,632.46,debit,Food & Dining
+TXN1024,05-09-2024,Mobile Recharge,1145.26,debit,Utilities
+TXN1025,27-07-2024,Electricity Bill,865.75,debit,Utilities
+TXN1026,10-12-2024,Amazon Purchase,3280.71,debit,Shopping
+TXN1027,17-08-2024,Petrol Pump,1549.56,debit,Transport
+TXN1028,08-10-2024,Amazon Purchase,,debit,Shopping
+TXN1029,01-05-2024,Petrol Pump,3936.56,debit,Transport
+TXN1030,18-07-2024,Spotify,2353.47,debit,Entertainment
+TXN1031,06-09-2024,Uber Ride,2443.99,debit,Transport
+TXN1032,30-01-2024,Cafe Coffee Day,3866.63,debit,Food & Dining
+TXN1033,05-04-2024,Reliance Digital,636.89,debit,Shopping
+TXN1034,23-10-2024,Freelance Payment,20484.54,credit,Freelance
+TXN1035,14-04-2024,Doctor Consultation,2198.35,debit,Healthcare
+TXN1036,07-02-2024,Grocery Store,5007.16,debit,Food & Dining
+TXN1037,08-03-2024,Pharmacy,7046.23,debit,Healthcare
+TXN1038,09-11-2024,Salary Credit,70035.9,credit,Salary
+TXN1039,15-05-2024,Amazon Purchase,5965.09,debit,Shopping
+TXN1040,17-12-2024,Steam Games,3959.4,debit,Entertainment
+TXN1041,21-05-2024,Swiggy Order,2735.1,debit,Food & Dining
+TXN1042,27-12-2024,Workshop Fee,176.39,debit,Education
+TXN1043,08-07-2024,Project Payment,8702.34,credit,Freelance
+TXN1044,21-01-2024,Doctor Consultation,5488.33,debit,Healthcare
+TXN1045,13-11-2024,Uber Ride,6930.39,debit,Transport
+TXN1046,19-06-2024,Coursera,2207.77,debit,Education
+TXN1047,23-04-2024,Gas Bill,2862.3,debit,Utilities
+TXN1048,23-07-2024,Lab Tests,6928.39,debit,Healthcare
+TXN1049,01-10-2024,Pharmacy,1011.2,debit,Healthcare
+TXN1050,25-02-2024,Client Transfer,13642.18,credit,Freelance
+TXN1051,22-10-2024,Internet Recharge,450.65,debit,Utilities
+TXN1052,09-12-2024,Internet Recharge,3507.25,debit,Utilities
+TXN1053,04-03-2024,Steam Games,2543.35,debit,Entertainment
+TXN1054,03-08-2024,Coursera,4962.57,debit,
+TXN1055,08-08-2024,Project Payment,21367.64,credit,Freelance
+TXN1056,27-03-2024,Myntra,4172.07,debit,Shopping
+TXN1057,10-12-2024,Hotstar,6471.85,debit,Entertainment
+TXN1058,07-02-2024,Rent Payment,18633.64,debit,Rent
+TXN1059,16-03-2024,Swiggy Order,6249.52,debit,Food & Dining
+TXN1060,12-10-2024,Electricity Bill,3706.05,debit,Utilities
+TXN1061,14-08-2024,Project Payment,27300.51,credit,Freelance
+TXN1062,31-08-2024,Rent Payment,17021.32,debit,Rent
+TXN1063,02-05-2024,Spotify,712.12,debit,Entertainment
+TXN1064,11-03-2024,Uber Ride,3125.98,debit,Transport
+TXN1065,26-08-2024,Udemy Course,1733.99,debit,Education
+TXN1066,21-10-2024,College Fee,146.58,debit,Education
+TXN1067,02-08-2024,Payroll,72039.02,credit,Salary
+TXN1068,05-09-2024,Grocery Store,2755.42,debit,Food & Dining
+TXN1069,06-03-2024,Project Payment,5674.16,credit,Freelance
+TXN1070,10-03-2024,Monthly Rent,8603.42,debit,Rent
+TXN1071,13-07-2024,Spotify,,debit,Entertainment
+TXN1072,28-06-2024,Electricity Bill,6271.74,debit,Utilities
+TXN1073,11-01-2024,Freelance Payment,10963.62,credit,Freelance
+TXN1074,11-05-2024,Doctor Consultation,4886.55,debit,Healthcare
+TXN1075,08-06-2024,Reliance Digital,302.86,debit,Shopping
+TXN1076,11-04-2024,Reliance Digital,5555.85,debit,Shopping
+TXN1077,03-11-2024,Reliance Digital,6282.82,debit,Shopping
+TXN1078,23-06-2024,Grocery Store,6596.41,debit,Food & Dining
+TXN1079,28-12-2024,Petrol Pump,1491.48,debit,Transport
+TXN1080,04-09-2024,Rent Payment,17908.82,debit,Rent
+TXN1081,22-05-2024,Monthly Rent,17005.72,debit,Rent
+TXN1082,15-06-2024,Petrol Pump,1775.75,debit,Transport
+TXN1083,21-05-2024,Salary Credit,65498.82,credit,Salary
+TXN1084,03-05-2024,PG Rent,,debit,Rent
+TXN1085,04-05-2024,Steam Games,3015.26,debit,Entertainment
+TXN1086,29-06-2024,Rent Payment,11679.48,debit,Rent
+TXN1087,19-12-2024,Uber Ride,1809.44,debit,Transport
+TXN1088,24-05-2024,Flipkart Order,2440.35,debit,Shopping
+TXN1089,24-01-2024,Cafe Coffee Day,2407.88,debit,Food & Dining
+TXN1090,07-01-2024,Client Transfer,16734.92,credit,Freelance
+TXN1091,01-09-2024,Amazon Purchase,3265.59,debit,Shopping
+TXN1092,15-10-2024,Netflix Subscription,7951.95,debit,Entertainment
+TXN1093,25-04-2024,Monthly Salary,63515.43,credit,Salary
+TXN1094,13-11-2024,Cafe Coffee Day,7684.86,debit,Food & Dining
+TXN1095,11-02-2024,Uber Ride,,debit,Transport
+TXN1096,29-05-2024,Zomato,2376.03,debit,Food & Dining
+TXN1097,15-05-2024,Project Payment,25097.64,credit,Freelance
+TXN1098,16-05-2024,Ola Cab,571.14,debit,Transport
+TXN1099,12-08-2024,DMart,5540.56,debit,Shopping
+TXN1100,11-02-2024,Freelance Payment,27235.57,credit,Freelance
+TXN1101,11-12-2024,Project Payment,28769.66,credit,Freelance
+TXN1102,30-03-2024,PG Rent,15818.11,debit,Rent
+TXN1103,08-09-2024,DMart,2848.89,debit,Shopping
+TXN1104,21-12-2024,Rent Payment,15951,debit,Rent
+TXN1105,09-05-2024,Pharmacy,7764.46,debit,Healthcare
+TXN1106,04-10-2024,Rent Payment,8650.45,debit,Rent
+TXN1107,27-01-2024,Internet Recharge,4438.84,debit,Utilities
+TXN1108,18-11-2024,Freelance Payment,,credit,Freelance
+TXN1109,28-02-2024,Monthly Rent,15772.52,debit,Rent
+TXN1110,31-07-2024,Rent Payment,10924.77,debit,Rent
+TXN1111,10-03-2024,Myntra,6204.13,debit,Shopping
+TXN1112,02-01-2024,BookMyShow,6716.06,debit,Entertainment
+TXN1113,04-09-2024,Lab Tests,4460.15,debit,Healthcare
+TXN1114,23-12-2024,Mobile Recharge,3125.47,debit,Utilities
+TXN1115,14-07-2024,,4013.1,debit,Education
+TXN1116,13-08-2024,,7292.49,debit,Shopping
+TXN1117,08-02-2024,Rent Payment,12062.73,debit,Rent
+TXN1118,30-09-2024,Book Purchase,5051.71,debit,Education
+TXN1119,30-04-2024,Hotstar,5999.45,debit,Entertainment
+TXN1120,15-08-2024,Metro Card Recharge,7237.05,debit,Transport
+TXN1121,15-03-2024,Mobile Recharge,3355.21,debit,Utilities
+TXN1122,14-07-2024,Project Payment,11020.74,credit,Freelance
+TXN1123,10-05-2024,Grocery Store,7219.55,debit,Food & Dining
+TXN1124,27-10-2024,Spotify,5553.48,debit,Entertainment
+TXN1125,24-02-2024,Gas Bill,4618.19,debit,Utilities
+TXN1126,03-12-2024,Book Purchase,163.97,debit,Education
+TXN1127,11-09-2024,Hotstar,4895.81,debit,Entertainment
+TXN1128,03-12-2024,Ola Cab,7236.89,debit,Transport
+TXN1129,08-03-2024,Myntra,2681.08,debit,Shopping
+TXN1130,06-07-2024,Payroll,77404.61,credit,Salary
+TXN1131,31-05-2024,Pharmacy,3799.82,debit,Healthcare
+TXN1132,11-12-2024,Workshop Fee,,debit,Education
+TXN1133,10-12-2024,Steam Games,3110.1,debit,Entertainment
+TXN1134,13-11-2024,Monthly Salary,77457.68,credit,Salary
+TXN1135,03-06-2024,Udemy Course,1204.24,debit,Education
+TXN1136,02-10-2024,Petrol Pump,3683.79,debit,Transport
+TXN1137,20-03-2024,Udemy Course,6686.18,debit,Education
+TXN1138,21-04-2024,Rent Payment,19406.66,debit,Rent
+TXN1139,26-11-2024,Pharmacy,3245.3,debit,Healthcare
+TXN1140,05-12-2024,Mobile Recharge,7771.64,debit,Utilities
+TXN1141,15-04-2024,Reliance Digital,1736.54,debit,Shopping
+TXN1142,01-11-2024,Restaurant Bill,6881.41,debit,Food & Dining
+TXN1143,04-12-2024,Zomato,217.4,debit,Food & Dining
+TXN1144,27-01-2024,Petrol Pump,4256.08,debit,Transport
+TXN1145,25-02-2024,PG Rent,10658.6,debit,Rent
+TXN1146,03-06-2024,PG Rent,19568.31,debit,Rent
+TXN1147,08-09-2024,Monthly Rent,18791.2,debit,Rent
+TXN1148,26-10-2024,Payroll,59755.56,credit,Salary
+TXN1149,20-02-2024,Reliance Digital,5794.64,debit,Shopping
+TXN1150,20-08-2024,College Fee,5863.94,debit,Education
+TXN1151,17-12-2024,Monthly Rent,9094.7,debit,Rent
+TXN1152,07-03-2024,Salary Credit,67593.95,credit,Salary
+TXN1153,06-12-2024,Udemy Course,7750.35,debit,Education
+TXN1154,02-12-2024,Monthly Rent,18167.3,debit,Rent
+TXN1155,25-04-2024,Workshop Fee,7798.92,debit,Education
+TXN1156,02-12-2024,Netflix Subscription,1525.29,debit,Entertainment
+TXN1157,14-03-2024,Project Payment,15019.61,credit,Freelance
+TXN1158,20-04-2024,College Fee,3683.8,debit,Education
+TXN1159,01-11-2024,Amazon Purchase,1329.08,debit,Shopping
+TXN1160,05-08-2024,PG Rent,13304.53,debit,Rent
+TXN1161,25-05-2024,Client Transfer,18173.35,credit,Freelance
+TXN1162,14-04-2024,Hotstar,6162.06,debit,Entertainment
+TXN1163,08-08-2024,Uber Ride,3103.64,debit,Transport
+TXN1164,06-02-2024,Udemy Course,3546.13,debit,Education
+TXN1165,26-07-2024,,1009.87,debit,Education
+TXN1166,19-12-2024,Pharmacy,3550.02,debit,Healthcare
+TXN1167,07-06-2024,Doctor Consultation,2731.24,debit,Healthcare
+TXN1168,27-06-2024,Doctor Consultation,1966.52,debit,Healthcare
+TXN1169,01-12-2024,Flipkart Order,7615.21,debit,Shopping
+TXN1170,14-12-2024,Project Payment,20882.46,credit,Freelance
+TXN1171,04-02-2024,Rent Payment,15576.62,debit,Rent
+TXN1172,24-08-2024,Monthly Rent,8682.68,debit,Rent
+TXN1173,10-11-2024,Project Payment,14612.06,credit,Freelance
+TXN1174,19-10-2024,Internet Recharge,4879.55,debit,Utilities
+TXN1175,24-06-2024,,5204.4,debit,Shopping
+TXN1176,08-11-2024,Metro Card Recharge,3045.53,debit,Transport
+TXN1177,19-11-2024,Pharmacy,2704.56,debit,Healthcare
+TXN1178,04-11-2024,Metro Card Recharge,743.87,debit,Transport
+TXN1179,05-12-2024,Coursera,4800.83,debit,Education
+TXN1180,06-03-2024,Salary Credit,69380.74,credit,Salary
+TXN1181,19-04-2024,Apollo Pharmacy,1616.84,debit,Healthcare
+TXN1182,16-09-2024,,76510.46,credit,Salary
+TXN1183,11-07-2024,Uber Ride,1528.68,debit,Transport
+TXN1184,23-01-2024,Book Purchase,5443.27,debit,Education
+TXN1185,17-08-2024,Mobile Recharge,1989.43,debit,Utilities
+TXN1186,13-12-2024,Client Transfer,16542,credit,Freelance
+TXN1187,12-04-2024,Freelance Payment,26825.05,credit,Freelance
+TXN1188,30-12-2024,Salary Credit,58551.89,credit,Salary
+TXN1189,11-08-2024,Flipkart Order,6551.96,debit,Shopping
+TXN1190,10-07-2024,Gas Bill,,debit,Utilities
+TXN1191,28-11-2024,Doctor Consultation,1187.04,debit,Healthcare
+TXN1192,27-12-2024,Rent Payment,,debit,Rent
+TXN1193,07-11-2024,Monthly Salary,53335.61,credit,Salary
+TXN1194,14-11-2024,Monthly Rent,9330.29,debit,
+TXN1195,03-05-2024,Metro Card Recharge,3490.99,debit,Transport
+TXN1196,13-02-2024,Monthly Salary,52030.38,credit,Salary
+TXN1197,18-07-2024,Monthly Rent,15628.05,debit,
+TXN1198,25-06-2024,Electricity Bill,6194.86,debit,Utilities
+TXN1199,25-11-2024,Petrol Pump,7848.47,debit,Transport
+TXN1200,22-08-2024,Restaurant Bill,1692.57,debit,Food & Dining
+TXN1201,22-07-2024,Monthly Salary,57599.41,credit,Salary
+TXN1202,01-12-2024,Lab Tests,1083.35,debit,Healthcare
+TXN1203,16-07-2024,Doctor Consultation,4020.01,debit,Healthcare
+TXN1204,05-08-2024,DMart,4859.38,debit,Shopping
+TXN1205,04-12-2024,BookMyShow,3622.73,debit,Entertainment
+TXN1206,29-06-2024,Client Transfer,11863.88,credit,Freelance
+TXN1207,05-07-2024,Payroll,70382.32,credit,Salary
+TXN1208,18-01-2024,Ola Cab,1964.36,debit,Transport
+TXN1209,19-03-2024,Rent Payment,12464.16,debit,Rent
+TXN1210,28-11-2024,,7688.11,debit,Entertainment
+TXN1211,01-03-2024,BookMyShow,5661.9,debit,Entertainment
+TXN1212,12-04-2024,Flipkart Order,6837.33,debit,Shopping
+TXN1213,15-12-2024,Lab Tests,5705.37,debit,Healthcare
+TXN1214,29-12-2024,Metro Card Recharge,4119.17,debit,Transport
+TXN1215,14-01-2024,Health Insurance,4620.99,debit,Healthcare
+TXN1216,03-02-2024,Spotify,7996.8,debit,Entertainment
+TXN1217,07-02-2024,Metro Card Recharge,5174.47,debit,Transport
+TXN1218,09-10-2024,Freelance Payment,24194.54,credit,Freelance
+TXN1219,22-09-2024,Metro Card Recharge,1400.79,debit,Transport
+TXN1220,25-05-2024,Myntra,1650.79,debit,Shopping
+TXN1221,17-02-2024,Payroll,55059.08,credit,Salary
+TXN1222,05-11-2024,Health Insurance,425.43,debit,Healthcare
+TXN1223,15-05-2024,Mobile Recharge,3391.04,debit,Utilities
+TXN1224,03-06-2024,Monthly Rent,17656.26,debit,Rent
+TXN1225,13-08-2024,College Fee,3769.09,debit,Education
+TXN1226,25-06-2024,Coursera,6109.25,debit,Education
+TXN1227,18-08-2024,Water Bill,864.81,debit,Utilities
+TXN1228,22-03-2024,Health Insurance,5796.91,debit,Healthcare
+TXN1229,06-06-2024,Monthly Rent,9080.59,debit,Rent
+TXN1230,25-01-2024,Restaurant Bill,4009.66,debit,Food & Dining
+TXN1231,25-02-2024,Coursera,7071.4,debit,Education
+TXN1232,18-10-2024,Salary Credit,60875.71,credit,Salary
+TXN1233,15-11-2024,Freelance Payment,8216.58,credit,Freelance
+TXN1234,06-07-2024,Uber Ride,4859.46,debit,Transport
+TXN1235,30-08-2024,Monthly Salary,54468.22,credit,Salary
+TXN1236,20-07-2024,Project Payment,26065.05,credit,Freelance
+TXN1237,15-10-2024,Spotify,6544.42,debit,Entertainment
+TXN1238,18-12-2024,Cafe Coffee Day,3849.26,debit,Food & Dining
+TXN1239,27-01-2024,Client Transfer,9262.8,credit,Freelance
+TXN1240,14-12-2024,Electricity Bill,4623.31,debit,Utilities
+TXN1241,30-07-2024,Gas Bill,4064.37,debit,Utilities
+TXN1242,27-12-2024,Rapido,1738,debit,Transport
+TXN1243,29-03-2024,PG Rent,12107.92,debit,Rent
+TXN1244,20-12-2024,Steam Games,3925.02,debit,Entertainment
+TXN1245,01-06-2024,Hotstar,5552.9,debit,Entertainment
+TXN1246,20-05-2024,Netflix Subscription,4630.47,debit,Entertainment
+TXN1247,15-03-2024,Netflix Subscription,2372.28,debit,Entertainment
+TXN1248,02-09-2024,Water Bill,6640.82,debit,Utilities
+TXN1249,27-10-2024,Water Bill,501.05,debit,Utilities
+TXN1250,18-06-2024,Monthly Rent,16174.3,debit,Rent
+TXN1251,30-11-2024,Rent Payment,15806.46,debit,Rent
+TXN1252,15-02-2024,Freelance Payment,18378.81,credit,Freelance
+TXN1253,31-03-2024,Grocery Store,6324.89,debit,Food & Dining
+TXN1254,20-01-2024,Restaurant Bill,4586.9,debit,Food & Dining
+TXN1255,05-10-2024,Monthly Salary,76677.8,credit,Salary
+TXN1256,18-06-2024,Petrol Pump,,debit,Transport
+TXN1257,11-12-2024,Water Bill,4926.54,debit,Utilities
+TXN1258,24-07-2024,Flipkart Order,7855.31,debit,
+TXN1259,16-08-2024,BookMyShow,,debit,Entertainment
+TXN1260,01-02-2024,DMart,2523.77,debit,Shopping
+TXN1261,08-06-2024,Myntra,3003.6,debit,Shopping
+TXN1262,06-11-2024,Apollo Pharmacy,5645.33,debit,Healthcare
+TXN1263,06-05-2024,Freelance Payment,18137.67,credit,Freelance
+TXN1264,07-10-2024,Salary Credit,67181.05,credit,Salary
+TXN1265,15-04-2024,Client Transfer,7273.54,credit,Freelance
+TXN1266,21-08-2024,Freelance Payment,18969.93,credit,Freelance
+TXN1267,02-01-2024,Mobile Recharge,676.93,debit,Utilities
+TXN1268,05-02-2024,Monthly Rent,11445.09,debit,Rent
+TXN1269,03-08-2024,Apollo Pharmacy,3643.44,debit,Healthcare
+TXN1270,03-10-2024,Metro Card Recharge,1037.2,debit,Transport
+TXN1271,02-01-2024,Restaurant Bill,3757.73,debit,Food & Dining
+TXN1272,23-08-2024,Doctor Consultation,2277.63,debit,Healthcare
+TXN1273,02-08-2024,Freelance Payment,11016.66,credit,Freelance
+TXN1274,25-01-2024,Electricity Bill,3277.9,debit,Utilities
+TXN1275,14-09-2024,Hotstar,6544.71,debit,Entertainment
+TXN1276,13-06-2024,Internet Recharge,7022.44,debit,Utilities
+TXN1277,12-10-2024,Project Payment,27789.44,credit,Freelance
+TXN1278,25-11-2024,Workshop Fee,2618,debit,Education
+TXN1279,30-08-2024,Water Bill,2475.82,debit,Utilities
+TXN1280,01-08-2024,Payroll,54022.78,credit,Salary
+TXN1281,08-07-2024,Reliance Digital,5824.22,debit,Shopping
+TXN1282,07-02-2024,Mobile Recharge,5822.01,debit,Utilities
+TXN1283,08-01-2024,Water Bill,7700.41,debit,Utilities
+TXN1284,05-11-2024,Gas Bill,7329.5,debit,Utilities
+TXN1285,02-07-2024,BookMyShow,2941.19,debit,Entertainment
+TXN1286,12-06-2024,Internet Recharge,2572.08,debit,Utilities
+TXN1287,10-10-2024,Project Payment,23000.3,credit,Freelance
+TXN1288,05-05-2024,PG Rent,15855.3,debit,Rent
+TXN1289,24-11-2024,Rent Payment,10018.8,debit,Rent
+TXN1290,04-10-2024,Cafe Coffee Day,367.21,debit,Food & Dining
+TXN1291,30-07-2024,Uber Ride,636.95,debit,Transport
+TXN1292,22-11-2024,,21482.11,credit,Freelance
+TXN1293,20-05-2024,Monthly Salary,50514.28,credit,Salary
+TXN1294,24-02-2024,Reliance Digital,1276.29,debit,Shopping
+TXN1295,22-07-2024,Myntra,7678.45,debit,Shopping
+TXN1296,11-02-2024,Swiggy Order,3301.7,debit,Food & Dining
+TXN1297,12-02-2024,Rent Payment,15738.89,debit,Rent
+TXN1298,22-01-2024,Water Bill,7220.06,debit,Utilities
+TXN1299,16-12-2024,,4551.73,debit,Entertainment
+TXN1300,27-10-2024,Petrol Pump,7438.11,debit,Transport
+TXN1301,12-12-2024,Monthly Salary,61515.39,credit,Salary
+TXN1302,26-06-2024,Swiggy Order,3553,debit,Food & Dining
+TXN1303,22-07-2024,Pharmacy,5109.57,debit,Healthcare
+TXN1304,11-07-2024,Coursera,5469.59,debit,Education
+TXN1305,07-02-2024,Myntra,1318.35,debit,Shopping
+TXN1306,24-02-2024,Amazon Purchase,7549.39,debit,Shopping
+TXN1307,08-08-2024,PG Rent,,debit,Rent
+TXN1308,02-11-2024,Apollo Pharmacy,197.49,debit,Healthcare
+TXN1309,04-05-2024,Project Payment,9239.57,credit,Freelance
+TXN1310,02-02-2024,Petrol Pump,2280.1,debit,Transport
+TXN1311,16-11-2024,PG Rent,15400.03,debit,
+TXN1312,13-11-2024,Book Purchase,3577.76,debit,Education
+TXN1313,02-06-2024,Health Insurance,7583.5,debit,Healthcare
+TXN1314,29-05-2024,PG Rent,17383.69,debit,Rent
+TXN1315,15-10-2024,Mobile Recharge,7978.39,debit,Utilities
+TXN1316,28-12-2024,Gas Bill,6401.72,debit,Utilities
+TXN1317,10-12-2024,Monthly Rent,15600.03,debit,Rent
+TXN1318,07-02-2024,PG Rent,13750.82,debit,Rent
+TXN1319,05-10-2024,Restaurant Bill,5642.91,debit,Food & Dining
+TXN1320,07-05-2024,Doctor Consultation,5211.3,debit,Healthcare
+TXN1321,18-06-2024,Udemy Course,183.33,debit,Education
+TXN1322,21-10-2024,Gas Bill,3055.54,debit,Utilities
+TXN1323,13-01-2024,Monthly Rent,11545.19,debit,Rent
+TXN1324,27-06-2024,BookMyShow,3697.13,debit,Entertainment
+TXN1325,22-12-2024,Rent Payment,8806.09,debit,Rent
+TXN1326,25-02-2024,Uber Ride,4176.35,debit,Transport
+TXN1327,26-07-2024,Uber Ride,,debit,Transport
+TXN1328,30-10-2024,College Fee,135.16,debit,Education
+TXN1329,22-10-2024,Reliance Digital,1576.98,debit,Shopping
+TXN1330,27-09-2024,Health Insurance,3170.25,debit,Healthcare
+TXN1331,29-03-2024,Steam Games,4762.33,debit,Entertainment
+TXN1332,10-07-2024,Rapido,3168.86,debit,Transport
+TXN1333,02-10-2024,Rapido,1418.24,debit,Transport
+TXN1334,02-07-2024,Grocery Store,1178.62,debit,Food & Dining
+TXN1335,16-12-2024,Rent Payment,16521.71,debit,Rent
+TXN1336,22-04-2024,Netflix Subscription,2271.34,debit,Entertainment
+TXN1337,10-09-2024,Payroll,53396.33,credit,Salary
+TXN1338,22-01-2024,PG Rent,10622.5,debit,Rent
+TXN1339,17-01-2024,Rent Payment,12182.92,debit,Rent
+TXN1340,01-05-2024,Mobile Recharge,5544.16,debit,Utilities
+TXN1341,15-04-2024,Electricity Bill,4603.59,debit,Utilities
+TXN1342,29-05-2024,Steam Games,2212.01,debit,Entertainment
+TXN1343,29-07-2024,Restaurant Bill,6949.68,debit,Food & Dining
+TXN1344,06-05-2024,College Fee,1223.16,debit,Education
+TXN1345,17-02-2024,Workshop Fee,6023.44,debit,Education
+TXN1346,24-10-2024,Swiggy Order,5874.36,debit,Food & Dining
+TXN1347,30-09-2024,Coursera,7748.22,debit,Education
+TXN1348,07-10-2024,Freelance Payment,19153.55,credit,Freelance
+TXN1349,20-02-2024,Monthly Rent,9490.85,debit,
+TXN1350,13-04-2024,Metro Card Recharge,1355.92,debit,Transport
+TXN1351,09-07-2024,Ola Cab,3231.1,debit,Transport
+TXN1352,26-12-2024,Amazon Purchase,1786.03,debit,Shopping
+TXN1353,05-01-2024,Pharmacy,7906.42,debit,Healthcare
+TXN1354,22-02-2024,Myntra,3003.74,debit,Shopping
+TXN1355,24-11-2024,,4291.02,debit,Transport
+TXN1356,17-11-2024,Petrol Pump,4967,debit,Transport
+TXN1357,04-03-2024,Project Payment,14600.8,credit,Freelance
+TXN1358,13-02-2024,Mobile Recharge,4847.89,debit,Utilities
+TXN1359,03-12-2024,Hotstar,4190.22,debit,Entertainment
+TXN1360,02-05-2024,Rent Payment,9352.92,debit,Rent
+TXN1361,03-07-2024,Doctor Consultation,3156.02,debit,Healthcare
+TXN1362,29-08-2024,,4740.17,debit,Shopping
+TXN1363,22-07-2024,Monthly Salary,68857.12,credit,Salary
+TXN1364,01-10-2024,Payroll,54580.41,credit,Salary
+TXN1365,20-03-2024,Monthly Salary,61721.95,credit,Salary
+TXN1366,23-12-2024,Coursera,557.46,debit,Education
+TXN1367,07-06-2024,Ola Cab,,debit,Transport
+TXN1368,21-09-2024,Hotstar,3037.77,debit,Entertainment
+TXN1369,16-01-2024,Apollo Pharmacy,2248.65,debit,Healthcare
+TXN1370,21-08-2024,Monthly Salary,51663.17,credit,Salary
+TXN1371,20-10-2024,,5952.16,debit,
+TXN1372,05-07-2024,Coursera,1513.79,debit,Education
+TXN1373,01-12-2024,Coursera,2642.24,debit,Education
+TXN1374,09-07-2024,Reliance Digital,5419.27,debit,Shopping
+TXN1375,24-07-2024,DMart,6941.65,debit,Shopping
+TXN1376,07-07-2024,Internet Recharge,4554.07,debit,Utilities
+TXN1377,09-09-2024,Mobile Recharge,,debit,Utilities
+TXN1378,26-06-2024,Restaurant Bill,111.55,debit,Food & Dining
+TXN1379,28-09-2024,Gas Bill,3987.03,debit,Utilities
+TXN1380,28-04-2024,Monthly Salary,71025.41,credit,Salary
+TXN1381,09-03-2024,Udemy Course,4775.98,debit,Education
+TXN1382,10-06-2024,Book Purchase,2612.66,debit,Education
+TXN1383,26-10-2024,Flipkart Order,934.7,debit,Shopping
+TXN1384,16-04-2024,Rent Payment,13560.16,debit,Rent
+TXN1385,26-12-2024,Freelance Payment,10375.52,credit,Freelance
+TXN1386,21-07-2024,Salary Credit,70315.5,credit,Salary
+TXN1387,19-08-2024,Payroll,66503.63,credit,Salary
+TXN1388,01-02-2024,Water Bill,1665.25,debit,Utilities
+TXN1389,27-10-2024,Netflix Subscription,272.22,debit,Entertainment
+TXN1390,18-06-2024,Amazon Purchase,7544.02,debit,Shopping
+TXN1391,11-09-2024,Grocery Store,5497.38,debit,Food & Dining
+TXN1392,17-03-2024,Cafe Coffee Day,4991.49,debit,Food & Dining
+TXN1393,01-02-2024,Myntra,3125.82,debit,Shopping
+TXN1394,05-10-2024,Grocery Store,6277.13,debit,Food & Dining
+TXN1395,14-09-2024,,2236.44,debit,Healthcare
+TXN1396,23-05-2024,Grocery Store,4282.52,debit,Food & Dining
+TXN1397,02-12-2024,Internet Recharge,4316.15,debit,Utilities
+TXN1398,21-10-2024,Book Purchase,7488.13,debit,Education
+TXN1399,23-12-2024,Health Insurance,322.83,debit,Healthcare
+TXN1400,06-04-2024,PG Rent,11708.64,debit,Rent
+TXN1401,26-09-2024,Monthly Rent,11980.81,debit,Rent
+TXN1402,14-06-2024,Swiggy Order,1266.92,debit,Food & Dining
+TXN1403,05-07-2024,Myntra,5665.85,debit,Shopping
+TXN1404,21-03-2024,College Fee,5228.52,debit,Education
+TXN1405,01-07-2024,Mobile Recharge,6534.19,debit,Utilities
+TXN1406,01-01-2024,Client Transfer,26268.92,credit,Freelance
+TXN1407,09-11-2024,Mobile Recharge,922.47,debit,Utilities
+TXN1408,12-06-2024,Ola Cab,6591.13,debit,Transport
+TXN1409,17-04-2024,Electricity Bill,2868.8,debit,Utilities
+TXN1410,02-08-2024,Petrol Pump,3995.35,debit,Transport
+TXN1411,22-10-2024,Water Bill,3665.17,debit,Utilities
+TXN1412,23-02-2024,Myntra,1443.83,debit,Shopping
+TXN1413,17-02-2024,Health Insurance,7883.68,debit,Healthcare
+TXN1414,06-11-2024,Coursera,523.09,debit,Education
+TXN1415,03-10-2024,BookMyShow,2449.47,debit,Entertainment
+TXN1416,28-01-2024,Pharmacy,3478.09,debit,Healthcare
+TXN1417,14-01-2024,Water Bill,5141.71,debit,Utilities
+TXN1418,29-08-2024,PG Rent,11180.05,debit,Rent
+TXN1419,05-04-2024,Monthly Rent,11159.55,debit,Rent
+TXN1420,22-12-2024,Amazon Purchase,5378.32,debit,Shopping
+TXN1421,01-02-2024,Workshop Fee,3407.19,debit,Education
+TXN1422,31-08-2024,Netflix Subscription,3218.95,debit,Entertainment
+TXN1423,19-10-2024,Freelance Payment,8007.05,credit,Freelance
+TXN1424,08-04-2024,Ola Cab,3444.66,debit,Transport
+TXN1425,31-10-2024,BookMyShow,7295.36,debit,Entertainment
+TXN1426,15-06-2024,Steam Games,3719.44,debit,Entertainment
+TXN1427,02-08-2024,DMart,1282.17,debit,Shopping
+TXN1428,24-02-2024,Freelance Payment,24643.64,credit,Freelance
+TXN1429,01-12-2024,,15307.55,debit,Rent
+TXN1430,21-12-2024,Udemy Course,3226.76,debit,Education
+TXN1431,17-05-2024,Pharmacy,2769.14,debit,Healthcare
+TXN1432,16-12-2024,Flipkart Order,1161.65,debit,Shopping
+TXN1433,01-08-2024,Project Payment,7232.17,credit,Freelance
+TXN1434,21-09-2024,Pharmacy,4170.63,debit,Healthcare
+TXN1435,25-09-2024,Freelance Payment,9343.43,credit,Freelance
+TXN1436,26-01-2024,Doctor Consultation,2264.42,debit,Healthcare
+TXN1437,16-01-2024,Internet Recharge,3961.42,debit,Utilities
+TXN1438,25-06-2024,Metro Card Recharge,6016.79,debit,Transport
+TXN1439,19-10-2024,Water Bill,5214.3,debit,Utilities
+TXN1440,15-12-2024,Grocery Store,7300.97,debit,
+TXN1441,05-06-2024,Spotify,7174.32,debit,Entertainment
+TXN1442,23-09-2024,,19612.18,credit,Freelance
+TXN1443,14-10-2024,Project Payment,12066.92,credit,Freelance
+TXN1444,15-06-2024,BookMyShow,5283.34,debit,Entertainment
+TXN1445,03-05-2024,Cafe Coffee Day,3292.38,debit,Food & Dining
+TXN1446,31-05-2024,Spotify,3296.33,debit,Entertainment
+TXN1447,24-06-2024,Mobile Recharge,5142.68,debit,Utilities
+TXN1448,28-03-2024,Salary Credit,58813.52,credit,Salary
+TXN1449,03-04-2024,Pharmacy,1855.8,debit,Healthcare
+TXN1450,09-07-2024,Steam Games,2423,debit,Entertainment
+TXN1451,13-11-2024,DMart,7126.47,debit,Shopping
+TXN1452,28-01-2024,Uber Ride,7939.55,debit,Transport
+TXN1453,14-03-2024,Doctor Consultation,6253.64,debit,Healthcare
+TXN1454,03-01-2024,Rent Payment,10512.59,debit,Rent
+TXN1455,15-02-2024,Rapido,3526.32,debit,Transport
+TXN1456,30-09-2024,Internet Recharge,7605.54,debit,Utilities
+TXN1457,03-01-2024,Water Bill,5578.85,debit,Utilities
+TXN1458,26-03-2024,Amazon Purchase,2455.8,debit,Shopping
+TXN1459,17-12-2024,Metro Card Recharge,7969.5,debit,Transport
+TXN1460,25-07-2024,Zomato,1872.14,debit,Food & Dining
+TXN1461,04-03-2024,Pharmacy,3064.02,debit,Healthcare
+TXN1462,25-01-2024,Amazon Purchase,481.06,debit,Shopping
+TXN1463,25-12-2024,Uber Ride,5592.02,debit,Transport
+TXN1464,18-05-2024,Project Payment,22518.16,credit,Freelance
+TXN1465,24-05-2024,Amazon Purchase,4032.14,debit,Shopping
+TXN1466,02-07-2024,Book Purchase,1366.95,debit,Education
+TXN1467,30-04-2024,Swiggy Order,5405.9,debit,Food & Dining
+TXN1468,16-02-2024,Salary Credit,71706.91,credit,Salary
+TXN1469,31-05-2024,Spotify,495.63,debit,Entertainment
+TXN1470,12-12-2024,Apollo Pharmacy,5934.47,debit,Healthcare
+TXN1471,05-12-2024,Metro Card Recharge,2924.47,debit,Transport
+TXN1472,24-06-2024,Ola Cab,3266.14,debit,Transport
+TXN1473,03-08-2024,Ola Cab,1146.84,debit,Transport
+TXN1474,29-10-2024,PG Rent,16140.72,debit,Rent
+TXN1475,16-12-2024,Petrol Pump,7371.14,debit,Transport
+TXN1476,09-06-2024,Cafe Coffee Day,6163.48,debit,Food & Dining
+TXN1477,22-06-2024,Payroll,70647.25,credit,Salary
+TXN1478,05-12-2024,Coursera,6728.36,debit,Education
+TXN1479,21-03-2024,Monthly Salary,75556.13,credit,Salary
+TXN1480,22-05-2024,Cafe Coffee Day,1859.38,debit,Food & Dining
+TXN1481,20-10-2024,Monthly Rent,18279.07,debit,Rent
+TXN1482,22-02-2024,College Fee,383.07,debit,Education
+TXN1483,22-11-2024,Steam Games,4542.43,debit,Entertainment
+TXN1484,24-04-2024,Rent Payment,14721.81,debit,Rent
+TXN1485,28-02-2024,Flipkart Order,117.36,debit,Shopping
+TXN1486,10-07-2024,Amazon Purchase,7185.33,debit,Shopping
+TXN1487,10-05-2024,Freelance Payment,9688.59,credit,Freelance
+TXN1488,22-06-2024,DMart,467.35,debit,Shopping
+TXN1489,22-08-2024,Project Payment,8365.9,credit,Freelance
+TXN1490,26-10-2024,PG Rent,17372.98,debit,Rent
+TXN1491,23-02-2024,Workshop Fee,4888.67,debit,Education
+TXN1492,20-12-2024,Internet Recharge,3243.17,debit,Utilities
+TXN1493,04-11-2024,Monthly Salary,75292.23,credit,Salary
+TXN1494,21-04-2024,Water Bill,5030.92,debit,Utilities
+TXN1495,28-11-2024,Rapido,4385.68,debit,Transport
+TXN1496,25-10-2024,Project Payment,22753.09,credit,Freelance
+TXN1497,04-08-2024,Cafe Coffee Day,941.12,debit,Food & Dining
+TXN1498,23-03-2024,BookMyShow,1256.78,debit,Entertainment
+TXN1499,02-07-2024,Monthly Rent,15393.31,debit,Rent
+TXN1049,01-10-2024,Pharmacy,1011.2,debit,Healthcare
+TXN1030,18-07-2024,Spotify,2353.47,debit,Entertainment
+TXN1065,26-08-2024,Udemy Course,1733.99,debit,Education
+TXN1089,24-01-2024,Cafe Coffee Day,2407.88,debit,Food & Dining
+TXN1036,07-02-2024,Grocery Store,5007.16,debit,Food & Dining
+TXN1088,24-05-2024,Flipkart Order,2440.35,debit,Shopping
+TXN1085,04-05-2024,Steam Games,3015.26,debit,Entertainment
+TXN1006,24-01-2024,Internet Recharge,7883.25,debit,Utilities
+TXN1048,23-07-2024,Lab Tests,6928.39,debit,Healthcare
+TXN1049,01-10-2024,Pharmacy,1011.2,debit,Healthcare
